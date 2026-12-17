@@ -1,0 +1,8 @@
+{
+  "status": "trained",
+  "models": [
+    "NumPy-IsolationForest",
+    "RBF-Kernel",
+    "kNN-Ensemble"
+  ]
+}
